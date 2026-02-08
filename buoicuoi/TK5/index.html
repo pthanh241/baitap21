@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Accordion Đơn Giản - TK5</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h2>Accordion Đơn Giản (TK5)</h2>
+
+    <div class="accordion">
+
+      <div class="accordion-item">
+        <button class="accordion-header">1. Accordion là gì?</button>
+        <div class="accordion-content">
+          <p>Accordion là một thành phần giao diện người dùng cho phép hiển thị / ẩn nội dung một cách gọn gàng. Người dùng chỉ cần bấm vào tiêu đề để xem hoặc ẩn phần nội dung bên dưới.</p>
+          <p>Thường được dùng trong FAQ, cài đặt, menu dọc, hoặc các phần thông tin chi tiết.</p>
+        </div>
+      </div>
+
+      <div class="accordion-item">
+        <button class="accordion-header">2. Tại sao nên dùng accordion?</button>
+        <div class="accordion-content">
+          <ul>
+            <li>Tiết kiệm không gian trên màn hình</li>
+            <li>Cải thiện trải nghiệm người dùng trên mobile</li>
+            <li>Giúp người dùng tập trung vào nội dung quan trọng</li>
+            <li>Dễ dàng mở rộng khi cần thêm câu hỏi/mục mới</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="accordion-item">
+        <button class="accordion-header">3. Cách hoạt động của accordion này?</button>
+        <div class="accordion-content">
+          <p>Chúng ta sử dụng:</p>
+          <ul>
+            <li><strong>CSS</strong>: max-height + overflow + transition để tạo hiệu ứng trượt</li>
+            <li><strong>JavaScript</strong>: classList.toggle() để bật/tắt class "active"</li>
+            <li>Không dùng height: auto trực tiếp vì không thể transition được</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="accordion-item">
+        <button class="accordion-header">4. Có thể mở nhiều accordion cùng lúc không?</button>
+        <div class="accordion-content">
+          <p>Có! Trong phiên bản này, các accordion hoạt động độc lập. Bạn có thể mở tất cả cùng lúc hoặc chỉ mở một cái tùy ý.</p>
+          <p>Nếu bài tập yêu cầu chỉ mở một accordion tại một thời điểm (accordion độc quyền), chỉ cần thêm một chút logic JS nữa là được.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

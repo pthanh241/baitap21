@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Tab View - Bài tập TK4</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h2>Tab View đơn giản</h2>
+
+    <!-- Các nút tab -->
+    <div class="tab-buttons">
+      <button class="tab-button active" data-tab="tab1">Giới thiệu</button>
+      <button class="tab-button" data-tab="tab2">Thông tin</button>
+      <button class="tab-button" data-tab="tab3">Liên hệ</button>
+    </div>
+
+    <!-- Nội dung các tab -->
+    <div id="tab1" class="tab-content active">
+      <h3>Tab 1 - Giới thiệu</h3>
+      <p>Đây là nội dung của tab đầu tiên. Tab này hiển thị mặc định khi mở trang.</p>
+      <p>Bạn có thể thêm văn bản, hình ảnh, danh sách, bảng biểu hoặc bất kỳ nội dung HTML nào vào đây.</p>
+    </div>
+
+    <div id="tab2" class="tab-content">
+      <h3>Tab 2 - Thông tin chi tiết</h3>
+      <p>Đây là nội dung tab thứ hai.</p>
+      <ul>
+        <li>Điểm nổi bật 1</li>
+        <li>Điểm nổi bật 2</li>
+        <li>Điểm nổi bật 3</li>
+      </ul>
+      <p>Tab này chỉ hiển thị khi bạn bấm vào nút "Thông tin".</p>
+    </div>
+
+    <div id="tab3" class="tab-content">
+      <h3>Tab 3 - Liên hệ</h3>
+      <p>Email: example@domain.com</p>
+      <p>Số điện thoại: 0909 123 456</p>
+      <p>Địa chỉ: Quận 1, TP. Hồ Chí Minh</p>
+      <p>Thời gian làm việc: 8:00 - 17:00 (Thứ 2 - Thứ 6)</p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
